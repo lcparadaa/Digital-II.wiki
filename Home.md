@@ -1,4 +1,5 @@
 La intoxicación por monóxido de carbono, aun con las campañas de prevención distrital, sigue siendo una de las causas de muerte accidental en los hogares Bogotanos. Se produce al haber una combustión incompleta entre el gas natural y otros productos que contienen carbono, presentándose al haber escapes provocados por imprudencia o falta de mantenimiento de algunos electrodomésticos en los domicilios tales como las estufas, los automóviles, sistemas de calefacción y calentadores de agua.
+
 **Problemática**
 
 Al inhalar monóxido de carbono, este reemplaza el oxígeno del torrente sanguíneo produciendo problemas respiratorios, dolor en el pecho, coma, confusión, convulsiones, mareo, somnolencia, desmayo, entre otros, los síntomas pueden variar de una persona a otra y afecta mas a los niños, a las personas mayores y a pacientes  cardíacos y con problemas respiratorios. Sin embargo, estos síntomas pueden confundirse con enfermedades virales y no advertir del peligro. [6]
